@@ -1,0 +1,25 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://btxf5x6cfabsa"
+path="res://.godot/imported/home_opening_5_h1.obj-03f5e072b6afe50384935035418ccc45.mesh"
+
+[deps]
+
+files=["res://.godot/imported/home_opening_5_h1.obj-03f5e072b6afe50384935035418ccc45.mesh"]
+
+source_file="res://home/home_opening_5_h1.obj"
+dest_files=["res://.godot/imported/home_opening_5_h1.obj-03f5e072b6afe50384935035418ccc45.mesh", "res://.godot/imported/home_opening_5_h1.obj-03f5e072b6afe50384935035418ccc45.mesh"]
+
+[params]
+
+generate_tangents=true
+generate_lods=true
+generate_shadow_mesh=true
+generate_lightmap_uv2=false
+generate_lightmap_uv2_texel_size=0.2
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+force_disable_mesh_compression=false
